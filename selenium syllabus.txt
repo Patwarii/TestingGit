@@ -1,0 +1,28 @@
+POM - Done
+
+Frame work
+TestNG what is testing with selenium
+Adv testing over j unit
+annotations in testNG
+assertions in testNg
+data provide annotations in test ng
+testing XML
+grouping
+Synchronization point
+
+
+
+DdT frame work
+with respect to Excel
+
+Handling frames and web table
+handling popup
+scroll action
+handling screenshot
+
+
+selenium locators all questions 
+validation command in selenium
+
+
+mouse hover operations
